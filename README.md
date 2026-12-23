@@ -22,27 +22,22 @@ I'm a software engineer in Accra, Ghana. I work at Virtual Solutions Ghana on [V
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://alikamatu.com/projects/veetickets-web"><img src="assets/veetickets.jpg" alt="Veetickets home page" width="100%"></a>
-      <h3>Veetickets</h3>
-      <p>Event ticketing, at my current job. I work on the organizer portal, who can access what, and the mobile app's checkout and ticket wallet.</p>
-      <p><sub>Next.js · TanStack Query · Flutter</sub></p>
-      <p><a href="https://alikamatu.com/projects/veetickets-web">Web case study</a> · <a href="https://alikamatu.com/projects/veetickets-customer-app">Mobile case study</a> · <a href="https://veetickets.com">Live site</a></p>
+      <a href="https://alikamatu.com/projects/wessbids"><img src="assets/wessbids.jpg" alt="WessBids home page" width="100%"></a>
     </td>
+    <td width="50%" valign="top">
+      <h3>WessBids</h3>
+      <p>Wholesale auctions for a US-based client. It imports bid spreadsheets, finds the highest bids, and keeps an append-only audit log.</p>
+      <p><sub>Rust · Axum · PostgreSQL · Next.js</sub></p>
+      <p><a href="https://alikamatu.com/projects/wessbids">Case study</a> · <a href="https://solar.verndly.com">Live site</a></p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://alikamatu.com/projects/allmap-hostels"><img src="assets/allmaphostels.jpg" alt="AllMapHostels home page" width="100%"></a>
       <h3>AllMapHostels</h3>
       <p>Hostel search and booking for students in Ghana: three Next.js applications and one NestJS API. It had 400+ signups in its first 31 days.</p>
       <p><sub>Next.js · NestJS · PostgreSQL · Prisma · Paystack</sub></p>
       <p><a href="https://alikamatu.com/projects/allmap-hostels">Case study</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://alikamatu.com/projects/wessbids"><img src="assets/wessbids.jpg" alt="WessBids home page" width="100%"></a>
-      <h3>WessBids</h3>
-      <p>Wholesale auctions for a US-based client. It imports bid spreadsheets, finds the highest bids, and keeps an append-only audit log.</p>
-      <p><sub>Rust · Axum · PostgreSQL · Next.js</sub></p>
-      <p><a href="https://alikamatu.com/projects/wessbids">Case study</a> · <a href="https://solar.verndly.com">Live site</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://alikamatu.com/projects/verndly"><img src="assets/verndly.jpg" alt="Verndly home page" width="100%"></a>
