@@ -1,119 +1,108 @@
-<div align="center">
+<a href="https://alikamatu.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+    <img src="assets/banner-light.png" alt="Hi, I'm Alikamatu Osama. Full-Stack Software Engineer. Backend systems, web and mobile applications, AI integrations." width="100%">
+  </picture>
+</a>
 
-# Hi there, I'm Alikamatu Osama 👋
+<p align="center">
+  <b><a href="https://alikamatu.com">Portfolio</a></b> &nbsp;·&nbsp;
+  <b><a href="https://alikamatu.com/resume.pdf">CV</a></b> &nbsp;·&nbsp;
+  <b><a href="https://www.linkedin.com/in/alikamatu">LinkedIn</a></b> &nbsp;·&nbsp;
+  <b><a href="https://x.com/notalikamatu">X</a></b> &nbsp;·&nbsp;
+  <b><a href="mailto:alikamatu14@gmail.com">alikamatu14@gmail.com</a></b>
+</p>
 
-**Full-Stack & Mobile Engineer**
+I'm a software engineer in Accra, Ghana. I work at Virtual Solutions Ghana on [Veetickets](https://veetickets.com), an event ticketing platform, across its Next.js web app and its Flutter mobile app. Outside work I build my own products, mostly ones where money or bookings have to come out right.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-alikamatu.com-1a73e8?style=for-the-badge&logo=google-chrome&logoColor=white)](https://alikamatu.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-alikamatu-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alikamatu)
-[![GitHub](https://img.shields.io/badge/GitHub-alikamatu-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alikamatu)
-[![Email](https://img.shields.io/badge/Email-alikamatu14@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alikamatu14@gmail.com)
-[![X](https://img.shields.io/badge/X-@notalikamatu-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/notalikamatu)
+**🟢 Open to full-time roles**, remote or in Accra.
 
-<br/>
-
-📍 **Accra, Ghana** &nbsp;•&nbsp; 💼 **Open to full-time engineering roles (remote or Accra)**
-
-</div>
-
----
-
-### 🚀 About Me
-
-I'm a full-stack and mobile software engineer who designs, builds, and operates production applications end-to-end — from database schemas, concurrency-safe APIs, and streaming LLM pipelines to responsive, accessible interfaces real users depend on.
-
-- 🏢 **Currently**: Founder & Lead Engineer at **Durabel** (Jan 2024 – Present). Previously Software Engineer (Full Stack) at **Seven Group Solutions** (Feb 2025 – Mar 2026).
-- 🏗️ **Production Track Record**: Built and launched **AllMapHostels** solo (400+ registered users in 31 days), engineered enterprise ops tooling tracking **$6.17M in monthly operations**, and developed **Verndly** (a verified multi-vendor marketplace with Paystack split payment ledgers).
-- 🧠 **AI & LLMs**: Architect of **Cairn**, a productivity SaaS powered by streaming **Anthropic Claude Sonnet 4.5**, with classified typed error recovery, PWA offline shells, and context-grounded AI planning.
-- 🎓 **Education**: BSc Information Technology Management, University of Professional Studies, Accra (UPSA), 2021–2025, Second Class Upper.
-
-- ⚙️ **Engineering Principles**:
-  - ✔️ Build for production reliability — real users, real edge cases, no demo shortcuts.
-  - ✔️ Document architecture, API specs, and deploy configs alongside code.
-  - ✔️ Small, tested, continuous iterations with robust error boundaries.
-  - ✔️ Solve race conditions with proper database locking and optimistic concurrency.
-
----
-
-### 🛠️ Tech Stack & Capabilities
-
-```
-Languages:        TypeScript, JavaScript, Python, SQL, HTML5/CSS3
-Frontend:         Next.js (App Router), React 19, React Native (Expo), Tailwind CSS v4, Framer Motion, Zustand
-Backend & APIs:   NestJS 11, Node.js, Express.js, REST APIs, WebSockets, Webhooks, Zod
-Databases & ORM:  PostgreSQL 16, Prisma 7, MongoDB, Redis, Supabase
-AI & LLM Ops:     Google Gemini API, OpenAI API, Streaming Readers, RAG / Vector Retrieval, Context Bundling
-Cloud & DevOps:   Docker, AWS, Vercel, Render, Cloudinary, Web Push (VAPID), GitHub Actions
-Fintech:          Paystack (Split Payments, Webhooks, Subaccounts, Double-Entry Ledgers)
-```
-
----
-
-### 🌟 Flagship Projects
+## Selected work
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">🏔️ Cairn — AI Productivity SaaS</h3>
-      <p align="center">
-        <a href="https://cairn.alikamatu.com"><img src="https://img.shields.io/badge/Live_App-cairn.alikamatu.com-0d9488?style=flat-square&logo=vercel&logoColor=white" alt="Live App" /></a>
-        <a href="https://github.com/alikamatu/cairn"><img src="https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-      </p>
-      <p>One calm app for tasks, habits, notes, and quarterly goals, with a streaming <b>Google Gemini</b> assistant that knows your context. 5 OKLCH themes, ⌘K keyboard navigation, installable PWA, free to start with Pro via Paystack.</p>
-      <p><b>Stack:</b> Next.js 16 · React 19 · TypeScript · Tailwind v4 · Zustand · Gemini API · Paystack · PWA</p>
+      <a href="https://alikamatu.com/projects/veetickets-web"><img src="assets/veetickets.jpg" alt="Veetickets home page" width="100%"></a>
+      <h3>Veetickets</h3>
+      <p>Event ticketing, at my current job. I work on the organizer portal, who can access what, and the mobile app's checkout and ticket wallet.</p>
+      <p><sub>Next.js · TanStack Query · Flutter</sub></p>
+      <p><a href="https://alikamatu.com/projects/veetickets-web">Web case study</a> · <a href="https://alikamatu.com/projects/veetickets-customer-app">Mobile case study</a> · <a href="https://veetickets.com">Live site</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">🏠 AllMapHostels — Hostel Discovery & Booking</h3>
-      <p align="center">
-        <a href="https://allmaphostels.com"><img src="https://img.shields.io/badge/Live_Site-allmaphostels.com-1e8e3e?style=flat-square&logo=vercel&logoColor=white" alt="Live Site" /></a>
-        <a href="https://github.com/alikamatu/allmap-hostels"><img src="https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-      </p>
-      <p>Hostel discovery and booking platform for Ghanaian university students. 4-app monorepo (Student App, Hostel Admin, Super Admin, Central API) with real bookings, Paystack payments, and Google Maps search. <b>400+ signups in 31 days · 19 hostels listed · 123 weekly active · GH₵390 MRR.</b></p>
-      <p><b>Stack:</b> Next.js · NestJS · PostgreSQL · Prisma · Google Maps · Paystack · Cloudinary</p>
+      <a href="https://alikamatu.com/projects/allmap-hostels"><img src="assets/allmaphostels.jpg" alt="AllMapHostels home page" width="100%"></a>
+      <h3>AllMapHostels</h3>
+      <p>Hostel search and booking for students in Ghana: three Next.js applications and one NestJS API. It had 400+ signups in its first 31 days.</p>
+      <p><sub>Next.js · NestJS · PostgreSQL · Prisma · Paystack</sub></p>
+      <p><a href="https://alikamatu.com/projects/allmap-hostels">Case study</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">🛍️ Verndly — Verified Marketplace</h3>
-      <p align="center">
-        <a href="https://verndly.com"><img src="https://img.shields.io/badge/Live_Site-verndly.com-6366f1?style=flat-square&logo=vercel&logoColor=white" alt="Live Site" /></a>
-        <a href="https://github.com/alikamatu/vendly"><img src="https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-      </p>
-      <p>Trust-driven marketplace for verified sellers: escrow protection, a 4% platform fee, Paystack split payments, a double-entry payout ledger, Google OAuth, and 2FA (TOTP + SMS).</p>
-      <p><b>Stack:</b> NestJS 11 · Next.js 16 · PostgreSQL · Prisma 7 · Redis · Docker · AWS · Turborepo</p>
+      <a href="https://alikamatu.com/projects/wessbids"><img src="assets/wessbids.jpg" alt="WessBids home page" width="100%"></a>
+      <h3>WessBids</h3>
+      <p>Wholesale auctions for a US-based client. It imports bid spreadsheets, finds the highest bids, and keeps an append-only audit log.</p>
+      <p><sub>Rust · Axum · PostgreSQL · Next.js</sub></p>
+      <p><a href="https://alikamatu.com/projects/wessbids">Case study</a> · <a href="https://solar.verndly.com">Live site</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">📱 Forbes Digitals — E-commerce Store</h3>
-      <p align="center">
-        <a href="https://forbesdigitals.com"><img src="https://img.shields.io/badge/Live_Site-forbesdigitals.com-f59e0b?style=flat-square&logo=vercel&logoColor=white" alt="Live Site" /></a>
-        <a href="https://github.com/alikamatu/fdl-commerce"><img src="https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-      </p>
-      <p>The e-commerce site I built for Forbes Digitals, a phone and gadget store: hot deals, the latest phones, and fast product pages from browsing to checkout.</p>
-      <p><b>Stack:</b> TypeScript</p>
+      <a href="https://alikamatu.com/projects/verndly"><img src="assets/verndly.jpg" alt="Verndly home page" width="100%"></a>
+      <h3>Verndly</h3>
+      <p>A marketplace for verified sellers, with a payment ledger and optional buyer escrow. Before launch, 11 stores have listed 360 products.</p>
+      <p><sub>NestJS · Next.js · PostgreSQL · Redis · Paystack</sub></p>
+      <p><a href="https://alikamatu.com/projects/verndly">Case study</a> · <a href="https://verndly.com">Live site</a> · <a href="https://github.com/alikamatu/vendly">Code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://alikamatu.com/projects/nibbl"><img src="assets/nibbl.jpg" alt="Nibbl home page" width="100%"></a>
+      <h3>Nibbl</h3>
+      <p>Restaurant ordering and payments, in development. Guests order from a table code, and staff see each order live.</p>
+      <p><sub>Go · MongoDB · WebSockets · Next.js</sub></p>
+      <p><a href="https://alikamatu.com/projects/nibbl">Case study</a> · <a href="https://nibbl.alikamatu.com">Live site</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://alikamatu.com/projects/cairn-app"><img src="assets/cairn.jpg" alt="Cairn home page" width="100%"></a>
+      <h3>Cairn</h3>
+      <p>A planner for tasks, habits, and goals, in beta. Changes apply instantly in the browser, and a Gemini assistant answers from your own data.</p>
+      <p><sub>Next.js · Zustand · MongoDB · Google Gemini API</sub></p>
+      <p><a href="https://alikamatu.com/projects/cairn-app">Case study</a> · <a href="https://github.com/alikamatu/cairn">Code</a></p>
     </td>
   </tr>
 </table>
 
----
+Also open source: [PoolTrace](https://github.com/alikamatu/pooltrace), a NestJS and PostgreSQL pipeline that tracks whether Solana liquidity pools stay active as they age.
 
-### 📊 GitHub Stats & Activity
+## A bug worth explaining
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=alikamatu&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=2dd4bf&icon_color=38bdf8&text_color=94a3b8" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alikamatu&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=2dd4bf&text_color=94a3b8" alt="Top Languages" width="48%" />
-</div>
+In AllMapHostels, if two students booked the last bed in a room at the same moment, both bookings could succeed. The fix makes each booking lock the room before it checks for space:
 
----
+```mermaid
+sequenceDiagram
+    participant A as Student A
+    participant DB as PostgreSQL
+    participant B as Student B
+    A->>DB: Lock the room
+    B->>DB: Lock the room
+    Note over DB,B: B has to wait
+    DB-->>A: 3 of 4 beds taken
+    A->>DB: Save booking, count is now 4
+    Note over A,DB: A is done, lock released
+    DB-->>B: 4 of 4 beds taken
+    Note over DB,B: B is refused, nothing is saved
+```
 
-### 📬 Let's Connect
+[Read how it works, and what it still doesn't solve](https://alikamatu.com/blog/stopping-double-bookings)
 
-<div align="center">
+## What I work with
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-alikamatu.com-1a73e8?style=for-the-badge&logo=google-chrome&logoColor=white)](https://alikamatu.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-alikamatu-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alikamatu)
-[![Email](https://img.shields.io/badge/Email-alikamatu14@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alikamatu14@gmail.com)
-[![X](https://img.shields.io/badge/X-@notalikamatu-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/notalikamatu)
-
-*Open to full-time engineering roles (remote or Accra).*
-
-</div>
+| Area | Tools |
+| :-- | :-- |
+| **Languages** | TypeScript, Go, Rust, Dart |
+| **Backend** | NestJS, Node.js, Axum, REST APIs, WebSockets, webhooks |
+| **Payments** | Paystack |
+| **Data** | PostgreSQL, MongoDB, Prisma, SQLx, Redis, Supabase |
+| **Web** | Next.js, React, Tailwind CSS, TanStack Query |
+| **Mobile** | Flutter, React Native, Expo |
+| **AI** | Google Gemini API, streaming responses |
+| **Cloud** | AWS EC2, S3 object storage, Linux, Docker, Nginx, PM2, GitHub Actions |
+| **Testing** | Jest, Vitest, Playwright |
